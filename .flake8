@@ -1,0 +1,30 @@
+# .flake8
+[flake8]
+# 检查的文件扩展名
+filename = *.py
+# 排除的目录/文件
+exclude = 
+    .git,
+    __pycache__,
+    .venv,
+    venv,
+    env,
+    .env,
+    migrations,
+    build,
+    *.egg-info
+# 最大行长度
+max-line-length = 88
+# 忽略的规则
+ignore = 
+    E203,   
+    W503,
+    E501,
+# 复杂度限制
+max-complexity = 15
+# 输出格式：文件名：行号：列号：错误码：错误信息
+format = %(path)s:%(row)d:%(col)d:%(code)s:%(text)s
+# 最低flake8版本
+min-version = 3.8.0
+
+
